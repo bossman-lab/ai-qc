@@ -46,3 +46,16 @@ print(f"Risk: {result.risk_level}, Passed: {result.all_passed}")
 | L2    | All passed, conf 0.8–0.95  | Property check pass  |
 | L3    | Some failed / conf < 0.8   | Recommend sampling   |
 | L4    | Critical check failed      | Mandatory human review|
+
+---
+
+## 提灯人 书卷系列
+
+| 卷 | Repo | 说明 |
+|:--:|------|------|
+| 核心卷 | [five-layer-os](https://github.com/bossman-lab/five-layer-os) | 五层操作系统：AI时代的人类决策框架 |
+| 卷1 | [fast-then-slow](https://github.com/bossman-lab/fast-then-slow) | 先快后慢：AI辅助开发的质量工程 |
+| 卷2 | [compress-to-understand](https://github.com/bossman-lab/compress-to-understand) | 学透：压缩即理解 |
+| 卷3 | [war-and-peace-in-ai](https://github.com/bossman-lab/war-and-peace-in-ai) | AI时代的战争与和平 |
+| 工具 | [ai-qc](https://github.com/bossman-lab/ai-qc) | L1-L4验证引擎 |
+| 索引 | [lantern-series](https://github.com/bossman-lab/lantern-series) | 全系列索引 |
